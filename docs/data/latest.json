@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T02:59:12.919340+00:00",
- "as_of": "2026-12-22",
+ "generated_at": "2026-12-23T01:57:51.535980+00:00",
+ "as_of": "2026-12-23",
  "stage": 1,
  "stage_raw": 1,
  "stage_name": "Fiscal Stress",
@@ -33,55 +33,55 @@
    "color": "#a457e8"
   }
  },
- "composite": 16.4,
- "driver_composite": 19.4,
+ "composite": 19.1,
+ "driver_composite": 23.3,
  "confirmation_composite": 3.9,
  "scores": {
   "fiscal_stress": {
-   "score": 42.0,
-   "driver_score": 42.0,
+   "score": 45.7,
+   "driver_score": 45.7,
    "confirmation_score": null,
    "coverage_pct": 100.0,
    "components": {
     "level_30y": {
      "points": 14.4,
      "max": 18.0,
-     "note": "30Y at 5.37%",
+     "note": "30Y at 5.41%",
      "missing": false,
      "kind": "driver"
     },
     "pctile_30y": {
      "points": 12.0,
      "max": 12.0,
-     "note": "30Y in 96th pctile of last 3y",
+     "note": "30Y in 97th pctile of last 3y",
      "missing": false,
      "kind": "driver"
     },
     "chg_30y_20d": {
-     "points": 1.53,
+     "points": 4.36,
      "max": 12.0,
-     "note": "30Y -3bp over 20d",
+     "note": "30Y +10bp over 20d",
      "missing": false,
      "kind": "driver"
     },
     "term_premium_level": {
      "points": 8.0,
      "max": 16.0,
-     "note": "10Y term premium +0.85%",
+     "note": "10Y term premium +0.88%",
      "missing": false,
      "kind": "driver"
     },
     "term_premium_chg_60d": {
-     "points": 0.57,
+     "points": 1.6,
      "max": 12.0,
-     "note": "term premium -12bp over 60d",
+     "note": "term premium -6bp over 60d",
      "missing": false,
      "kind": "driver"
     },
     "curve_stress": {
-     "points": 0.18,
+     "points": 0.0,
      "max": 8.0,
-     "note": "30Y-3M steepened -18bp in 60d",
+     "note": "30Y-3M steepened -25bp in 60d",
      "missing": false,
      "kind": "driver"
     },
@@ -102,36 +102,36 @@
    }
   },
   "financial_repression": {
-   "score": 2.5,
-   "driver_score": 2.8,
+   "score": 6.1,
+   "driver_score": 6.9,
    "confirmation_score": 0.0,
    "coverage_pct": 100.0,
    "components": {
     "real_yield_level": {
      "points": 0.0,
      "max": 18.0,
-     "note": "10Y real yield +2.84%",
+     "note": "10Y real yield +2.87%",
      "missing": false,
      "kind": "driver"
     },
     "real_yield_trend_60d": {
-     "points": 0.0,
+     "points": 2.02,
      "max": 18.0,
-     "note": "real yield +21bp over 60d",
+     "note": "real yield +11bp over 60d",
      "missing": false,
      "kind": "driver"
     },
     "infl_realyield_divergence": {
      "points": 0.0,
      "max": 22.0,
-     "note": "CPI YoY trend +0.02pp & real yield +21bp/60d",
+     "note": "CPI YoY trend +0.02pp & real yield +11bp/60d",
      "missing": false,
      "kind": "driver"
     },
     "long_end_capped": {
-     "points": 2.47,
+     "points": 4.07,
      "max": 16.0,
-     "note": "30Y +8bp over 60d [财政压力门 ×0.40]",
+     "note": "30Y +1bp over 60d [财政压力门 ×0.52]",
      "missing": false,
      "kind": "driver"
     },
@@ -145,57 +145,57 @@
     "dollar_debase": {
      "points": 0.0,
      "max": 12.0,
-     "note": "dollar +5.0% over 60d",
+     "note": "dollar +4.9% over 60d",
      "missing": false,
      "kind": "confirmation"
     }
    }
   },
   "debasement": {
-   "score": 1.4,
-   "driver_score": 4.9,
+   "score": 2.0,
+   "driver_score": 7.2,
    "confirmation_score": 0.0,
    "coverage_pct": 100.0,
    "components": {
     "dxy_trend": {
      "points": 0.0,
      "max": 18.0,
-     "note": "dollar +5.0% / 60d",
+     "note": "dollar +4.9% / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "gold_trend": {
      "points": 0.0,
      "max": 20.0,
-     "note": "gold -16.0% / 60d",
+     "note": "gold -13.6% / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "gold_ath_proximity": {
      "points": 0.0,
      "max": 10.0,
-     "note": "gold -31.7% from ATH",
+     "note": "gold -32.1% from ATH",
      "missing": false,
      "kind": "confirmation"
     },
     "btc_trend": {
      "points": 0.0,
      "max": 14.0,
-     "note": "BTC -44.2% / 60d",
+     "note": "BTC -41.9% / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "infl_expectations": {
-     "points": 1.36,
+     "points": 1.28,
      "max": 16.0,
-     "note": "5y5y forward 2.17%, -19bp/60d",
+     "note": "5y5y forward 2.16%, -17bp/60d",
      "missing": false,
      "kind": "driver"
     },
     "real_yield_support": {
-     "points": 0.0,
+     "points": 0.74,
      "max": 12.0,
-     "note": "real yield +21bp / 60d",
+     "note": "real yield +11bp / 60d",
      "missing": false,
      "kind": "driver"
     },
@@ -209,8 +209,8 @@
    }
   },
   "btc_liquidity": {
-   "score": 18.1,
-   "driver_score": 27.7,
+   "score": 20.4,
+   "driver_score": 33.5,
    "confirmation_score": 11.7,
    "coverage_pct": 100.0,
    "components": {
@@ -222,44 +222,44 @@
      "kind": "driver"
     },
     "real_yield_direction": {
-     "points": 0.0,
+     "points": 2.31,
      "max": 18.0,
-     "note": "real yield +21bp / 60d",
+     "note": "real yield +11bp / 60d",
      "missing": false,
      "kind": "driver"
     },
     "dxy_direction": {
      "points": 0.0,
      "max": 14.0,
-     "note": "dollar +5.0% / 60d",
+     "note": "dollar +4.9% / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "btc_trend_20d": {
      "points": 0.0,
      "max": 14.0,
-     "note": "BTC -23.8% / 20d",
+     "note": "BTC -19.9% / 20d",
      "missing": false,
      "kind": "confirmation"
     },
     "btc_vs_gold": {
      "points": 0.0,
      "max": 12.0,
-     "note": "BTC -28.2pp vs gold / 60d",
+     "note": "BTC -28.3pp vs gold / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "btc_vs_ndx": {
      "points": 0.0,
      "max": 10.0,
-     "note": "BTC -35.3pp vs Nasdaq / 60d",
+     "note": "BTC -32.8pp vs Nasdaq / 60d",
      "missing": false,
      "kind": "confirmation"
     },
     "credit_risk_gate": {
      "points": 7.0,
      "max": 10.0,
-     "note": "HY OAS 3.65%",
+     "note": "HY OAS 3.57%",
      "missing": false,
      "kind": "confirmation"
     }
@@ -274,7 +274,7 @@
    "signal_cn": "中性",
    "emoji": "⚪",
    "index": 3,
-   "reason": "贬值分 1，阶段基线 偏多",
+   "reason": "贬值分 2，阶段基线 偏多",
    "posture": {
     "action_cn": "维持",
     "action_en": "Hold",
@@ -301,8 +301,8 @@
      "delta": 0,
      "arrow": "→"
     },
-    "days_held": 84,
-    "summary_cn": "已在「中性」维持 84 个交易日，无变化"
+    "days_held": 85,
+    "summary_cn": "已在「中性」维持 85 个交易日，无变化"
    }
   },
   "btc": {
@@ -312,7 +312,7 @@
    "signal_cn": "谨慎",
    "emoji": "🟡",
    "index": 2,
-   "reason": "BTC流动性分 18，阶段基线 中性",
+   "reason": "BTC流动性分 20，阶段基线 中性",
    "posture": {
     "action_cn": "降低风险",
     "action_en": "De-risk",
@@ -339,8 +339,8 @@
      "delta": -1,
      "arrow": "↓"
     },
-    "days_held": 58,
-    "summary_cn": "已在「谨慎」维持 58 个交易日，无变化"
+    "days_held": 59,
+    "summary_cn": "已在「谨慎」维持 59 个交易日，无变化"
    }
   },
   "ust30": {
@@ -350,7 +350,7 @@
    "signal_cn": "谨慎",
    "emoji": "🟡",
    "index": 2,
-   "reason": "财政压力分 42",
+   "reason": "财政压力分 46",
    "posture": {
     "action_cn": "降低风险",
     "action_en": "De-risk",
@@ -377,8 +377,8 @@
      "delta": 1,
      "arrow": "↑"
     },
-    "days_held": 58,
-    "summary_cn": "已在「谨慎」维持 58 个交易日，无变化"
+    "days_held": 59,
+    "summary_cn": "已在「谨慎」维持 59 个交易日，无变化"
    }
   },
   "usd": {
@@ -388,7 +388,7 @@
    "signal_cn": "中性",
    "emoji": "⚪",
    "index": 3,
-   "reason": "贬值分 1",
+   "reason": "贬值分 2",
    "posture": {
     "action_cn": "维持",
     "action_en": "Hold",
@@ -415,8 +415,8 @@
      "delta": 1,
      "arrow": "↑"
     },
-    "days_held": 58,
-    "summary_cn": "已在「中性」维持 58 个交易日，无变化"
+    "days_held": 59,
+    "summary_cn": "已在「中性」维持 59 个交易日，无变化"
    }
   }
  },
@@ -430,21 +430,21 @@
     "key": "long_end_stable",
     "label_cn": "30Y 不再持续上升",
     "passed": true,
-    "detail": "30Y 60日 +8bp",
+    "detail": "30Y 60日 +1bp",
     "target": "< +20bp"
    },
    {
     "key": "dollar_weak",
     "label_cn": "美元转弱",
     "passed": false,
-    "detail": "美元 60日 +5.0%",
+    "detail": "美元 60日 +4.9%",
     "target": "< 0%"
    },
    {
     "key": "real_yield_down",
     "label_cn": "实际利率下降",
     "passed": false,
-    "detail": "10Y 实际利率 60日 +21bp",
+    "detail": "10Y 实际利率 60日 +11bp",
     "target": "< -10bp"
    },
    {
@@ -458,7 +458,7 @@
     "key": "btc_gold_breakout",
     "label_cn": "BTC/黄金比价 20日走强",
     "passed": false,
-    "detail": "BTC/黄金比价 20日 -28.1%",
+    "detail": "BTC/黄金比价 20日 -22.2%",
     "target": "> 0%"
    },
    {
@@ -481,25 +481,25 @@
     "key": "fiscal_stress_min",
     "label_cn": "财政压力分 ≥ 55",
     "passed": false,
-    "actual": 42.0,
+    "actual": 45.7,
     "target": "Fiscal Stress ≥ 55",
-    "detail": "实际 42.0",
+    "detail": "实际 45.7",
     "threshold": 55.0,
     "direction": ">=",
     "unit": "pt",
-    "gap": -13.0
+    "gap": -9.299999999999997
    },
    {
     "key": "long_end_elevated",
     "label_cn": "长端处于高位",
     "passed": true,
-    "actual": 5.37,
+    "actual": 5.41,
     "target": "30Y ≥ 5.0% 或 3年百分位 ≥ 70",
-    "detail": "30Y 5.37% / 96th",
+    "detail": "30Y 5.41% / 97th",
     "threshold": 5.0,
     "direction": ">=",
     "unit": "%",
-    "gap": 0.3700000000000001
+    "gap": 0.41000000000000014
    },
    {
     "key": "treasury_intervention",
@@ -529,30 +529,30 @@
     "key": "term_premium_elevated",
     "label_cn": "期限溢价抬升",
     "passed": true,
-    "actual": 0.8474,
+    "actual": 0.8779,
     "target": "10Y 期限溢价 ≥ 0.50%",
-    "detail": "实际 +0.85%",
+    "detail": "实际 +0.88%",
     "threshold": 0.5,
     "direction": ">=",
     "unit": "%",
-    "gap": 0.34740000000000004
+    "gap": 0.3779
    },
    {
     "key": "dollar_weakening",
     "label_cn": "美元走弱",
     "passed": false,
-    "actual": 5.006918473885835,
+    "actual": 4.90316775184505,
     "target": "美元 60日 < 0%",
-    "detail": "实际 +5.0%",
+    "detail": "实际 +4.9%",
     "threshold": 0.0,
     "direction": "<",
     "unit": "%",
-    "gap": 5.006918473885835
+    "gap": 4.90316775184505
    }
   ],
   "done": 3,
   "total": 2,
-  "note": "尚缺：财政压力分 42 未达 55（辅助条件 3 项已达标，需 2 项）"
+  "note": "尚缺：财政压力分 46 未达 55（辅助条件 3 项已达标，需 2 项）"
  },
  "nearest_triggers": [
   {
@@ -572,95 +572,62 @@
    "label_cn": "财政压力分 ≥ 55",
    "unit": "pt",
    "direction": ">=",
-   "actual": 42.0,
+   "actual": 45.7,
    "threshold": 55.0,
-   "need": 13.0,
-   "distance": 1.3,
+   "need": 9.299999999999997,
+   "distance": 0.9299999999999997,
    "primary_met": false,
-   "need_cn": "还差 13.0 分"
+   "need_cn": "还差 9.3 分"
   },
   {
    "key": "dollar_weakening",
    "label_cn": "美元走弱",
    "unit": "%",
    "direction": "<",
-   "actual": 5.006918473885835,
+   "actual": 4.90316775184505,
    "threshold": 0.0,
-   "need": 5.006918473885835,
-   "distance": 5.006918473885835,
+   "need": 4.90316775184505,
+   "distance": 4.90316775184505,
    "primary_met": false,
-   "need_cn": "还差 5.01%"
+   "need_cn": "还差 4.90%"
   }
  ],
  "scenarios": {
   "weights": {
-   "normalisation": 32.0,
-   "fiscal_dominance": 32.0,
-   "financial_repression": 13.3,
+   "normalisation": 31.3,
+   "fiscal_dominance": 33.7,
+   "financial_repression": 14.5,
    "qe_ycc": 4.1,
-   "debt_crisis": 18.6
+   "debt_crisis": 16.4
   },
   "raw": {
-   "normalisation": 0.496,
-   "fiscal_dominance": 0.496,
-   "financial_repression": 0.207,
+   "normalisation": 0.497,
+   "fiscal_dominance": 0.535,
+   "financial_repression": 0.23,
    "qe_ycc": 0.064,
-   "debt_crisis": 0.289
+   "debt_crisis": 0.26
   },
   "ranked": [
-   {
-    "key": "normalisation",
-    "name_cn": "正常化",
-    "color": "#2ea043",
-    "pct": 32.0,
-    "conditions": [
-     {
-      "label_cn": "通胀在回落",
-      "value": 0.22556358597522452,
-      "detail": "CPI YoY 3м趋势 +0.02pp"
-     },
-     {
-      "label_cn": "实际利率回到正常区间",
-      "value": 1.0,
-      "detail": "10Y 实际利率 +2.84%"
-     },
-     {
-      "label_cn": "长端未持续上行",
-      "value": 0.5333333333333332,
-      "detail": "30Y 60日 +8bp"
-     },
-     {
-      "label_cn": "期限溢价不高",
-      "value": 0.3205454545454545,
-      "detail": "期限溢价 +0.85%"
-     },
-     {
-      "label_cn": "财政压力分低",
-      "value": 0.4,
-      "detail": "财政压力 42"
-     }
-    ]
-   },
    {
     "key": "fiscal_dominance",
     "name_cn": "财政主导",
     "color": "#e8873a",
-    "pct": 32.0,
+    "pct": 33.7,
     "conditions": [
      {
       "label_cn": "长端处于高位",
-      "value": 0.835714285714286,
-      "detail": "30Y 5.37%"
+      "value": 0.8642857142857145,
+      "detail": "30Y 5.41%"
      },
      {
       "label_cn": "期限溢价抬升",
-      "value": 0.7061666666666667,
-      "detail": "期限溢价 +0.85%"
+      "value": 0.7315833333333334,
+      "detail": "期限溢价 +0.88%"
      },
      {
       "label_cn": "期限溢价仍在走高",
-      "value": 0.05550000000000013,
-      "detail": "期限溢价 60日 -12bp"
+      "value": 0.15583333333333335,
+      "detail": "期限溢价 60日 -6bp"
      },
      {
       "label_cn": "通胀顽固",
@@ -674,8 +641,41 @@
      },
      {
       "label_cn": "财政压力分高",
-      "value": 0.37777777777777777,
-      "detail": "财政压力 42"
+      "value": 0.4600000000000001,
+      "detail": "财政压力 46"
+     }
+    ]
+   },
+   {
+    "key": "normalisation",
+    "name_cn": "正常化",
+    "color": "#2ea043",
+    "pct": 31.3,
+    "conditions": [
+     {
+      "label_cn": "通胀在回落",
+      "value": 0.22556358597522452,
+      "detail": "CPI YoY 3м趋势 +0.02pp"
+     },
+     {
+      "label_cn": "实际利率回到正常区间",
+      "value": 1.0,
+      "detail": "10Y 实际利率 +2.87%"
+     },
+     {
+      "label_cn": "长端未持续上行",
+      "value": 0.6500000000000002,
+      "detail": "30Y 60日 +1bp"
+     },
+     {
+      "label_cn": "期限溢价不高",
+      "value": 0.2928181818181818,
+      "detail": "期限溢价 +0.88%"
+     },
+     {
+      "label_cn": "财政压力分低",
+      "value": 0.3177777777777777,
+      "detail": "财政压力 46"
      }
     ]
    },
@@ -683,32 +683,32 @@
     "key": "debt_crisis",
     "name_cn": "债务危机",
     "color": "#f0f0f0",
-    "pct": 18.6,
+    "pct": 16.4,
     "conditions": [
      {
       "label_cn": "长端失控上行",
       "value": 0.0,
-      "detail": "30Y 60日 +8bp"
+      "detail": "30Y 60日 +1bp"
      },
      {
       "label_cn": "期限溢价飙升",
       "value": 0.0,
-      "detail": "期限溢价 60日 -12bp"
+      "detail": "期限溢价 60日 -6bp"
      },
      {
       "label_cn": "信用利差走阔",
-      "value": 0.32499999999999984,
-      "detail": "HY OAS 60日 +72bp"
+      "value": 0.21874999999999986,
+      "detail": "HY OAS 60日 +55bp"
      },
      {
       "label_cn": "信用利差绝对水平高",
-      "value": 0.11842105263157889,
-      "detail": "HY OAS 3.65%"
+      "value": 0.09736842105263149,
+      "detail": "HY OAS 3.57%"
      },
      {
       "label_cn": "避险失灵（美元与黄金同向异动）",
-      "value": 1.0,
-      "detail": "美元 +5.0% / 黄金 -16.0%"
+      "value": 0.983861291974175,
+      "detail": "美元 +4.9% / 黄金 -13.6%"
      }
     ]
    },
@@ -716,17 +716,17 @@
     "key": "financial_repression",
     "name_cn": "金融压抑",
     "color": "#e5484d",
-    "pct": 13.3,
+    "pct": 14.5,
     "conditions": [
      {
       "label_cn": "实际利率在下行",
-      "value": 0.0,
-      "detail": "实际利率 60日 +21bp"
+      "value": 0.057142857142856676,
+      "detail": "实际利率 60日 +11bp"
      },
      {
       "label_cn": "实际利率水平被压低",
       "value": 0.0,
-      "detail": "10Y 实际利率 +2.84%"
+      "detail": "10Y 实际利率 +2.87%"
      },
      {
       "label_cn": "通胀未下行",
@@ -735,13 +735,13 @@
      },
      {
       "label_cn": "长端被压住（未失控）",
-      "value": 0.5529411764705882,
-      "detail": "30Y 60日 +8bp"
+      "value": 0.635294117647059,
+      "detail": "30Y 60日 +1bp"
      },
      {
       "label_cn": "美元走弱",
       "value": 0.0,
-      "detail": "美元 60日 +5.0%"
+      "detail": "美元 60日 +4.9%"
      },
      {
       "label_cn": "已有压抑性政策动作",
@@ -769,18 +769,18 @@
      {
       "label_cn": "实际利率下行配合",
       "value": 0.0,
-      "detail": "实际利率 60日 +21bp"
+      "detail": "实际利率 60日 +11bp"
      },
      {
       "label_cn": "金融压抑分已高",
       "value": 0.0,
-      "detail": "金融压抑 2"
+      "detail": "金融压抑 6"
      }
     ]
    }
   ],
-  "leader": "normalisation",
-  "leader_cn": "正常化",
+  "leader": "fiscal_dominance",
+  "leader_cn": "财政主导",
   "note": "以上是「今天的数据有多符合各条路径的特征」的规则映射并归一化，不是校准过的预测概率。金融压抑这类体制几十年一遇，没有任何数据集能校准出它的真实发生概率。"
  },
  "narrative_tracker": {
@@ -797,8 +797,8 @@
       "id": "real_yield_down",
       "label_cn": "实际利率下行（机制核心要求）",
       "passed": false,
-      "detail": "+21bp（需 < -10bp）",
-      "actual": 0.20999999999999996,
+      "detail": "+11bp（需 < -10bp）",
+      "actual": 0.11000000000000032,
       "target": "< -0.1",
       "unit": "bp"
      },
@@ -806,8 +806,8 @@
       "id": "term_premium_up",
       "label_cn": "期限溢价上行（市场在要财政风险溢价）",
       "passed": false,
-      "detail": "-12bp（需 > +10bp）",
-      "actual": -0.11669999999999991,
+      "detail": "-6bp（需 > +10bp）",
+      "actual": -0.056499999999999995,
       "target": "> 0.1",
       "unit": "bp"
      },
@@ -815,8 +815,8 @@
       "id": "long_end_capped",
       "label_cn": "30Y 从高位回落（真的被封住）",
       "passed": false,
-      "detail": "+8bp（需 < -10bp）",
-      "actual": 0.08000000000000007,
+      "detail": "+1bp（需 < -10bp）",
+      "actual": 0.009999999999999787,
       "target": "< -0.1",
       "unit": "bp"
      },
@@ -824,8 +824,8 @@
       "id": "dollar_weak",
       "label_cn": "美元实质走弱",
       "passed": false,
-      "detail": "+5.0%（需 < -2.0%）",
-      "actual": 5.006918473885835,
+      "detail": "+4.9%（需 < -2.0%）",
+      "actual": 4.90316775184505,
       "target": "< -2.0",
       "unit": "%"
      },
@@ -833,14 +833,14 @@
       "id": "debasement_pair",
       "label_cn": "金与 BTC 同涨（贬值交易特征）",
       "passed": false,
-      "detail": "-16.0%（需 > +0.0%） / -44.2%（需 > +0.0%）",
+      "detail": "-13.6%（需 > +0.0%） / -41.9%（需 > +0.0%）",
       "sub": [
        {
         "id": "g",
         "label_cn": "黄金上涨",
         "passed": false,
-        "detail": "-16.0%（需 > +0.0%）",
-        "actual": -15.972418867823047,
+        "detail": "-13.6%（需 > +0.0%）",
+        "actual": -13.560788249942235,
         "target": "> 0.0",
         "unit": "%"
        },
@@ -848,8 +848,8 @@
         "id": "b",
         "label_cn": "BTC 上涨",
         "passed": false,
-        "detail": "-44.2%（需 > +0.0%）",
-        "actual": -44.15945853552707,
+        "detail": "-41.9%（需 > +0.0%）",
+        "actual": -41.87453312436834,
         "target": "> 0.0",
         "unit": "%"
        }
@@ -860,8 +860,8 @@
       "id": "btc_独立牛",
       "label_cn": "BTC 明显强于股票（独立牛/轮动牛）",
       "passed": false,
-      "detail": "-35.3%（需 > +10.0%）",
-      "actual": -35.30490006476738,
+      "detail": "-32.8%（需 > +10.0%）",
+      "actual": -32.79644782458207,
       "target": "> 10.0",
       "unit": "%"
      }
@@ -871,8 +871,8 @@
       "id": "real_yield_up",
       "label_cn": "实际利率上行（与机制方向相反）",
       "passed": true,
-      "detail": "+21bp（需 > +10bp）",
-      "actual": 0.20999999999999996,
+      "detail": "+11bp（需 > +10bp）",
+      "actual": 0.11000000000000032,
       "target": "> 0.1",
       "unit": "bp"
      },
@@ -889,8 +889,8 @@
       "id": "long_end_rising",
       "label_cn": "长端继续上行（没有被封住）",
       "passed": false,
-      "detail": "+8bp（需 > +15bp）",
-      "actual": 0.08000000000000007,
+      "detail": "+1bp（需 > +15bp）",
+      "actual": 0.009999999999999787,
       "target": "> 0.15",
       "unit": "bp"
      },
@@ -898,8 +898,8 @@
       "id": "dollar_rebound",
       "label_cn": "美元反弹（贬值交易平仓）",
       "passed": true,
-      "detail": "+5.0%（需 > +2.0%）",
-      "actual": 5.006918473885835,
+      "detail": "+4.9%（需 > +2.0%）",
+      "actual": 4.90316775184505,
       "target": "> 2.0",
       "unit": "%"
      },
@@ -907,14 +907,14 @@
       "id": "btc_alone",
       "label_cn": "BTC 独涨而黄金下跌（非宏观贬值驱动）",
       "passed": false,
-      "detail": "-28.2%（需 > +15.0%） / -16.0%（需 < +0.0%）",
+      "detail": "-28.3%（需 > +15.0%） / -13.6%（需 < +0.0%）",
       "sub": [
        {
         "id": "spread",
         "label_cn": "BTC 大幅跑赢黄金",
         "passed": false,
-        "detail": "-28.2%（需 > +15.0%）",
-        "actual": -28.187039667704028,
+        "detail": "-28.3%（需 > +15.0%）",
+        "actual": -28.313744874426106,
         "target": "> 15.0",
         "unit": "%"
        },
@@ -922,8 +922,8 @@
         "id": "gold_down",
         "label_cn": "黄金下跌",
         "passed": true,
-        "detail": "-16.0%（需 < +0.0%）",
-        "actual": -15.972418867823047,
+        "detail": "-13.6%（需 < +0.0%）",
+        "actual": -13.560788249942235,
         "target": "< 0.0",
         "unit": "%"
        }
@@ -985,8 +985,8 @@
       "id": "y30_above_520",
       "label_cn": "30Y 站上 5.20%（测试线被突破）",
       "passed": true,
-      "detail": "5.37%（需 >= 5.20%）",
-      "actual": 5.37,
+      "detail": "5.41%（需 >= 5.20%）",
+      "actual": 5.41,
       "target": ">= 5.2",
       "unit": "lvl%"
      },
@@ -1003,8 +1003,8 @@
       "id": "gold_pressured",
       "label_cn": "黄金承压",
       "passed": true,
-      "detail": "-1.6%（需 < +0.0%）",
-      "actual": -1.5882506533289265,
+      "detail": "-0.7%（需 < +0.0%）",
+      "actual": -0.7117771280869434,
       "target": "< 0.0",
       "unit": "%"
      },
@@ -1012,8 +1012,8 @@
       "id": "usd_supported",
       "label_cn": "美元获得支撑",
       "passed": true,
-      "detail": "+0.5%（需 > +0.0%）",
-      "actual": 0.5174016874730958,
+      "detail": "+0.4%（需 > +0.0%）",
+      "actual": 0.41808677418637696,
       "target": "> 0.0",
       "unit": "%"
      },
@@ -1021,8 +1021,8 @@
       "id": "tp_up",
       "label_cn": "期限溢价上行（市场在要财政风险溢价）",
       "passed": false,
-      "detail": "-12bp（需 > +5bp）",
-      "actual": -0.11819999999999997,
+      "detail": "-6bp（需 > +5bp）",
+      "actual": -0.055400000000000005,
       "target": "> 0.05",
       "unit": "bp"
      }
@@ -1032,8 +1032,8 @@
       "id": "y30_below_520",
       "label_cn": "30Y 回落至 5.20% 下方",
       "passed": false,
-      "detail": "5.37%（需 < 5.20%）",
-      "actual": 5.37,
+      "detail": "5.41%（需 < 5.20%）",
+      "actual": 5.41,
       "target": "< 5.2",
       "unit": "lvl%"
      },
@@ -1050,8 +1050,8 @@
       "id": "gold_strong",
       "label_cn": "黄金不承压反而明显上涨",
       "passed": false,
-      "detail": "-1.6%（需 > +1.0%）",
-      "actual": -1.5882506533289265,
+      "detail": "-0.7%（需 > +1.0%）",
+      "actual": -0.7117771280869434,
       "target": "> 1.0",
       "unit": "%"
      },
@@ -1059,8 +1059,8 @@
       "id": "long_end_falling",
       "label_cn": "长端收益率在下行",
       "passed": false,
-      "detail": "+11bp（需 < -5bp）",
-      "actual": 0.11000000000000032,
+      "detail": "+17bp（需 < -5bp）",
+      "actual": 0.16999999999999993,
       "target": "< -0.05",
       "unit": "bp"
      },
@@ -1068,8 +1068,8 @@
       "id": "tp_down",
       "label_cn": "期限溢价不涨反跌",
       "passed": true,
-      "detail": "-12bp（需 < +0bp）",
-      "actual": -0.11819999999999997,
+      "detail": "-6bp（需 < +0bp）",
+      "actual": -0.055400000000000005,
       "target": "< 0.0",
       "unit": "bp"
      }
@@ -1134,7 +1134,7 @@
       "id": "weak_jobs_no_repricing",
       "label_cn": "就业疲弱但加息定价未回落（核心特征）",
       "passed": true,
-      "detail": "-6000.00（需 < +80000.00） / +7bp（需 > -10bp）",
+      "detail": "-6000.00（需 < +80000.00） / +14bp（需 > -10bp）",
       "sub": [
        {
         "id": "wj",
@@ -1149,8 +1149,8 @@
         "id": "np",
         "label_cn": "加息定价未明显回落",
         "passed": true,
-        "detail": "+7bp（需 > -10bp）",
-        "actual": 0.0699999999999994,
+        "detail": "+14bp（需 > -10bp）",
+        "actual": 0.14000000000000057,
         "target": "> -0.1",
         "unit": "bp"
        }
@@ -1161,8 +1161,8 @@
       "id": "hike_priced_high",
       "label_cn": "加息定价维持高位",
       "passed": true,
-      "detail": "0.56%（需 > 0.30%）",
-      "actual": 0.5599999999999996,
+      "detail": "0.61%（需 > 0.30%）",
+      "actual": 0.6100000000000003,
       "target": "> 0.3",
       "unit": "lvl%"
      },
@@ -1171,7 +1171,7 @@
       "label_cn": "通胀预期未回落",
       "passed": true,
       "detail": "+5bp（需 > -10bp）",
-      "actual": 0.04999999999999982,
+      "actual": 0.050000000000000266,
       "target": "> -0.1",
       "unit": "bp"
      },
@@ -1190,7 +1190,7 @@
       "id": "weak_jobs_kills_hike",
       "label_cn": "就业疲弱且加息定价明显回落（直接反证）",
       "passed": false,
-      "detail": "-6000.00（需 < +80000.00） / +7bp（需 < -15bp）",
+      "detail": "-6000.00（需 < +80000.00） / +14bp（需 < -15bp）",
       "sub": [
        {
         "id": "wj2",
@@ -1205,8 +1205,8 @@
         "id": "rp",
         "label_cn": "加息定价明显回落",
         "passed": false,
-        "detail": "+7bp（需 < -15bp）",
-        "actual": 0.0699999999999994,
+        "detail": "+14bp（需 < -15bp）",
+        "actual": 0.14000000000000057,
         "target": "< -0.15",
         "unit": "bp"
        }
@@ -1217,8 +1217,8 @@
       "id": "hike_trade_fades",
       "label_cn": "加息定价整体消退",
       "passed": false,
-      "detail": "0.56%（需 < 0.15%）",
-      "actual": 0.5599999999999996,
+      "detail": "0.61%（需 < 0.15%）",
+      "actual": 0.6100000000000003,
       "target": "< 0.15",
       "unit": "lvl%"
      },
@@ -1226,7 +1226,7 @@
       "id": "his_own_escape",
       "label_cn": "他自陈的逆转条件成立（就业转负+失业率≥4.2+加息交易逆转）",
       "passed": false,
-      "detail": "-6000.00（需 <= +0.00） / 4.00%（需 >= 4.20%） / -20bp（需 < -20bp）",
+      "detail": "-6000.00（需 <= +0.00） / 4.00%（需 >= 4.20%） / -2bp（需 < -20bp）",
       "sub": [
        {
         "id": "neg",
@@ -1249,9 +1249,9 @@
        {
         "id": "rev",
         "label_cn": "加息定价20日大幅回落",
-        "passed": true,
-        "detail": "-20bp（需 < -20bp）",
-        "actual": -0.20000000000000018,
+        "passed": false,
+        "detail": "-2bp（需 < -20bp）",
+        "actual": -0.019999999999999574,
         "target": "< -0.2",
         "unit": "bp"
        }
@@ -1263,7 +1263,7 @@
       "label_cn": "通胀预期明显回落（通胀不再是决定变量）",
       "passed": false,
       "detail": "+5bp（需 < -15bp）",
-      "actual": 0.04999999999999982,
+      "actual": 0.050000000000000266,
       "target": "< -0.15",
       "unit": "bp"
      }
@@ -1332,7 +1332,7 @@
     "name_cn": "真实利率重定价（非财政溢价）",
     "active": false,
     "severity": 0.0,
-    "evidence": "30Y +8bp / 实际利率 +21bp（60日）",
+    "evidence": "30Y +1bp / 实际利率 +11bp（60日）",
     "implication_cn": "市场在重新定价真实利率，而不是在给财政风险要溢价。这直接削弱金融压抑论。"
    },
    {
@@ -1340,15 +1340,15 @@
     "name_cn": "通胀实质回落 + 实际利率上行",
     "active": false,
     "severity": 0.0,
-    "evidence": "CPI YoY 3м +0.02pp / 实际利率 +21bp",
+    "evidence": "CPI YoY 3м +0.02pp / 实际利率 +11bp",
     "implication_cn": "反通胀正常化路径，财政主导逻辑减弱。"
    },
    {
     "key": "C_dollar_squeeze",
     "name_cn": "美元大涨 + 金/BTC 双杀",
     "active": true,
-    "severity": 0.6108994016051585,
-    "evidence": "美元 +5.0% / 黄金 -16.0% / BTC -44.2%",
+    "severity": 0.5974118077398565,
+    "evidence": "美元 +4.9% / 黄金 -13.6% / BTC -41.9%",
     "implication_cn": "贬值交易在平仓，可能是美元流动性收紧。此时 BTC/黄金的宏观理由不成立。"
    },
    {
@@ -1356,7 +1356,7 @@
     "name_cn": "BTC 独涨（非宏观驱动）",
     "active": false,
     "severity": 0.0,
-    "evidence": "BTC -44.2% / 黄金 -16.0% / 实际利率 +21bp / 美元 +5.0%",
+    "evidence": "BTC -41.9% / 黄金 -13.6% / 实际利率 +11bp / 美元 +4.9%",
     "implication_cn": "BTC 上涨来自加密圈内部流动性而非宏观贬值。别把这波涨幅记在宏观假设头上。"
    },
    {
@@ -1364,75 +1364,73 @@
     "name_cn": "驱动与市场确认背离",
     "active": false,
     "severity": 0.0,
-    "evidence": "驱动分 19 vs 市场确认分 4（差 +15）",
+    "evidence": "驱动分 23 vs 市场确认分 4（差 +19）",
     "implication_cn": "宏观驱动已具备但市场未确认：要么你早了，要么驱动读错了。"
    }
   ],
   "active_count": 1,
-  "severity_total": 0.61,
-  "thesis_penalty": 11.0
+  "severity_total": 0.6,
+  "thesis_penalty": 10.8
  },
  "stability": {
-  "days_in_stage": 60,
+  "days_in_stage": 61,
   "flips_90d": 2,
   "trustworthy": true
  },
  "confidence": {
-  "confidence": 91.9,
-  "penalty": 8.1,
-  "notes": [
-   "THREEFYTP10 滞后 11 天（正常上限 8 天）−6"
-  ]
+  "confidence": 97.2,
+  "penalty": 2.8,
+  "notes": []
  },
  "narrative": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "headline": "Stage 1 — 财政压力（Fiscal Stress）",
   "today": [
    {
     "label": "30Y 美债",
-    "value": "5.37%",
-    "change": "+11bp",
+    "value": "5.41%",
+    "change": "+17bp",
     "arrow": "↑",
-    "raw_change": 0.11000000000000032
+    "raw_change": 0.16999999999999993
    },
    {
     "label": "10Y 实际利率",
-    "value": "2.84%",
-    "change": "+5bp",
+    "value": "2.87%",
+    "change": "+9bp",
     "arrow": "↑",
-    "raw_change": 0.04999999999999982
+    "raw_change": 0.0900000000000003
    },
    {
     "label": "10Y 期限溢价",
-    "value": "0.85%",
-    "change": "-6bp",
-    "arrow": "↓",
-    "raw_change": -0.05740000000000001
+    "value": "0.88%",
+    "change": "+3bp",
+    "arrow": "↑",
+    "raw_change": 0.03049999999999997
    },
    {
     "label": "美元 DXY",
-    "value": "106.27",
-    "change": "+0.5%",
+    "value": "106.16",
+    "change": "+0.4%",
     "arrow": "↑",
-    "raw_change": 0.5174016874730958
+    "raw_change": 0.41808677418637696
    },
    {
     "label": "黄金",
-    "value": "$3,631",
-    "change": "-1.6%",
+    "value": "$3,613",
+    "change": "-0.7%",
     "arrow": "↓",
-    "raw_change": -1.5882506533289265
+    "raw_change": -0.7117771280869434
    },
    {
     "label": "BTC",
-    "value": "$45,405",
-    "change": "+3.2%",
+    "value": "$47,125",
+    "change": "+5.3%",
     "arrow": "↑",
-    "raw_change": 3.2200681534057196
+    "raw_change": 5.253700366845648
    }
   ],
   "movers": [],
-  "verdict": "当前处于 Stage 1（财政压力），综合 16/100。驱动 19 与市场确认 4 大体一致。市场在定价加息（2年期高出政策利率上限 56bp）。这对金融压抑论是结构性不利：压抑要求联储被财政绑住并压低实际利率，而定价加息说明联储仍在主张独立性。长端归因：长端名义净变动很小，但内部发生轮动：实际利率上行、通胀预期回落。这是偏鹰的实际利率重定价，不是财政主导。距离 Stage 2（财政主导观察）：尚缺：财政压力分 42 未达 55（辅助条件 3 项已达标，需 2 项）。⚠️ 反向信号触发 1 项（美元大涨 + 金/BTC 双杀），支持性评分已扣减 11。该阶段已持续 60 天。",
+  "verdict": "当前处于 Stage 1（财政压力），综合 19/100。驱动 23 与市场确认 4 大体一致。市场在定价加息（2年期高出政策利率上限 61bp）。这对金融压抑论是结构性不利：压抑要求联储被财政绑住并压低实际利率，而定价加息说明联储仍在主张独立性。长端归因：长端基本持平。距离 Stage 2（财政主导观察）：尚缺：财政压力分 46 未达 55（辅助条件 3 项已达标，需 2 项）。⚠️ 反向信号触发 1 项（美元大涨 + 金/BTC 双杀），支持性评分已扣减 11。该阶段已持续 61 天。",
   "strategy": [
    {
     "stage_note": "财政压力显现：黄金开始有配置理由，长久期美债降低。",
@@ -1441,25 +1439,25 @@
       "asset_cn": "黄金",
       "signal_cn": "中性",
       "emoji": "⚪",
-      "reason": "贬值分 1，阶段基线 偏多"
+      "reason": "贬值分 2，阶段基线 偏多"
      },
      {
       "asset_cn": "BTC",
       "signal_cn": "谨慎",
       "emoji": "🟡",
-      "reason": "BTC流动性分 18，阶段基线 中性"
+      "reason": "BTC流动性分 20，阶段基线 中性"
      },
      {
       "asset_cn": "长久期美债",
       "signal_cn": "谨慎",
       "emoji": "🟡",
-      "reason": "财政压力分 42"
+      "reason": "财政压力分 46"
      },
      {
       "asset_cn": "美元",
       "signal_cn": "中性",
       "emoji": "⚪",
-      "reason": "贬值分 1"
+      "reason": "贬值分 2"
      }
     ]
    }
@@ -1475,59 +1473,59 @@
   "repression_score": 0.0
  },
  "yield_decomposition": {
-  "d10y_60d": 0.020000000000000462,
-  "real_60d": 0.20999999999999996,
-  "breakeven_60d": -0.20000000000000018,
-  "termprem_60d": -0.11669999999999991,
-  "driver": "rotation_real_up",
-  "driver_cn": "长端名义净变动很小，但内部发生轮动：实际利率上行、通胀预期回落。这是偏鹰的实际利率重定价，不是财政主导。"
+  "d10y_60d": -0.09000000000000075,
+  "real_60d": 0.11000000000000032,
+  "breakeven_60d": -0.16999999999999993,
+  "termprem_60d": -0.056499999999999995,
+  "driver": "flat",
+  "driver_cn": "长端基本持平"
  },
  "key_metrics": [
   {
    "key": "dgs30",
    "label": "30Y 美债",
    "series": "DGS30",
-   "value": 5.37,
+   "value": 5.41,
    "unit": "%",
-   "change": 0.11000000000000032,
+   "change": 0.16999999999999993,
    "change_unit": "bp",
-   "as_of": "2026-12-18",
-   "stale_days": 4,
+   "as_of": "2026-12-21",
+   "stale_days": 2,
    "source_url": "https://fred.stlouisfed.org/series/DGS30"
   },
   {
    "key": "dfii10",
    "label": "10Y 实际利率",
    "series": "DFII10",
-   "value": 2.84,
+   "value": 2.87,
    "unit": "%",
-   "change": 0.04999999999999982,
+   "change": 0.0900000000000003,
    "change_unit": "bp",
-   "as_of": "2026-12-18",
-   "stale_days": 4,
+   "as_of": "2026-12-21",
+   "stale_days": 2,
    "source_url": "https://fred.stlouisfed.org/series/DFII10"
   },
   {
    "key": "tp10",
    "label": "10Y 期限溢价",
    "series": "THREEFYTP10",
-   "value": 0.8474,
+   "value": 0.8779,
    "unit": "%",
-   "change": -0.05740000000000001,
+   "change": 0.03049999999999997,
    "change_unit": "bp",
-   "as_of": "2026-12-11",
-   "stale_days": 11,
+   "as_of": "2026-12-18",
+   "stale_days": 5,
    "source_url": "https://fred.stlouisfed.org/series/THREEFYTP10"
   },
   {
    "key": "t5yifr",
    "label": "5Y5Y 通胀预期",
    "series": "T5YIFR",
-   "value": 2.17,
+   "value": 2.16,
    "unit": "%",
-   "change": 0.08000000000000007,
+   "change": 0.050000000000000266,
    "change_unit": "bp",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "stale_days": 1,
    "source_url": "https://fred.stlouisfed.org/series/T5YIFR"
   },
@@ -1540,18 +1538,18 @@
    "change": 0.01954913121982038,
    "change_unit": "pp",
    "as_of": "2026-11-01",
-   "stale_days": 51,
+   "stale_days": 52,
    "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL"
   },
   {
    "key": "dxy",
    "label": "美元 DXY",
    "series": "DXY",
-   "value": 106.26699829101562,
+   "value": 106.16200256347656,
    "unit": "",
-   "change": 0.5174016874730958,
+   "change": 0.41808677418637696,
    "change_unit": "%",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "stale_days": 0,
    "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB"
   },
@@ -1559,11 +1557,11 @@
    "key": "gold",
    "label": "黄金",
    "series": "GOLD",
-   "value": 3631.0,
+   "value": 3612.89990234375,
    "unit": "$",
-   "change": -1.5882506533289265,
+   "change": -0.7117771280869434,
    "change_unit": "%",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "stale_days": 0,
    "source_url": "https://finance.yahoo.com/quote/GC=F"
   },
@@ -1571,11 +1569,11 @@
    "key": "btc",
    "label": "BTC",
    "series": "BTC",
-   "value": 45405.0,
+   "value": 47124.75,
    "unit": "$",
-   "change": 3.2200681534057196,
+   "change": 5.253700366845648,
    "change_unit": "%",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "stale_days": 0,
    "source_url": "https://www.coingecko.com/en/coins/bitcoin"
   },
@@ -1583,11 +1581,11 @@
    "key": "btcgold",
    "label": "BTC/黄金 比价",
    "series": "BTC",
-   "value": 12.504819608923162,
+   "value": 13.043469587803793,
    "unit": "",
-   "change": -28.126113916763305,
+   "change": -22.19219464377312,
    "change_unit": "%",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "stale_days": 0,
    "source_url": ""
   },
@@ -1600,7 +1598,7 @@
    "change": 47000.0,
    "change_unit": "",
    "as_of": "2026-11-01",
-   "stale_days": 51,
+   "stale_days": 52,
    "source_url": "https://fred.stlouisfed.org/series/PAYEMS"
   },
   {
@@ -1612,7 +1610,7 @@
    "change": -0.09999999999999964,
    "change_unit": "pp",
    "as_of": "2026-11-01",
-   "stale_days": 51,
+   "stale_days": 52,
    "source_url": "https://fred.stlouisfed.org/series/UNRATE"
   },
   {
@@ -1624,19 +1622,19 @@
    "change": -21000.0,
    "change_unit": "",
    "as_of": "2026-12-12",
-   "stale_days": 10,
+   "stale_days": 11,
    "source_url": "https://fred.stlouisfed.org/series/ICSA"
   },
   {
    "key": "polspread",
    "label": "2Y − 政策利率",
    "series": "DGS2",
-   "value": 0.5599999999999996,
+   "value": 0.6100000000000003,
    "unit": "%",
    "change": null,
    "change_unit": "",
-   "as_of": "2026-12-18",
-   "stale_days": 4,
+   "as_of": "2026-12-21",
+   "stale_days": 2,
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU"
   },
   {
@@ -1648,30 +1646,30 @@
    "change": -7.695048094050572,
    "change_unit": "%",
    "as_of": "2026-12-15",
-   "stale_days": 7,
+   "stale_days": 8,
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO"
   },
   {
    "key": "netliq",
    "label": "净流动性",
    "series": "WALCL",
-   "value": 5.899707,
+   "value": 5.899741,
    "unit": "T$",
-   "change": 0.5220591279670117,
+   "change": 0.5227754568492227,
    "change_unit": "%",
    "as_of": "2026-12-16",
-   "stale_days": 6,
+   "stale_days": 7,
    "source_url": "https://fred.stlouisfed.org/series/WALCL"
   },
   {
    "key": "btc_spot",
    "label": "BTC 实时",
    "series": "BTC",
-   "value": 45399.0,
+   "value": 47118.0,
    "unit": "$",
-   "change": -0.4163149800032849,
+   "change": 4.755785505761246,
    "change_unit": "%",
-   "as_of": "2026-12-22T02:57:53+00:00",
+   "as_of": "2026-12-23T01:57:01+00:00",
    "stale_days": 0,
    "source_url": "https://www.coingecko.com/en/coins/bitcoin"
   }
